@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-16",
- "total": 66,
+ "updated": "2026-12-01",
+ "total": 65,
  "unreleased": [
   {
    "s": 489,
@@ -20,11 +20,6 @@
   {
    "s": 746,
    "n": "Wishiwashi",
-   "gen": 7
-  },
-  {
-   "s": 771,
-   "n": "Pyukumuku",
    "gen": 7
   },
   {
@@ -355,5 +350,11 @@
    "gen": 9
   }
  ],
- "recently_released": []
+ "recently_released": [
+  {
+   "s": 771,
+   "n": "Pyukumuku",
+   "date": "2026-12-01"
+  }
+ ]
 }
